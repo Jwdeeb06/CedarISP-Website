@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <clipPath id="sq">
+      <path d="M 0 256&#xA;               C 0 96 96 0 256 0&#xA;               C 416 0 512 96 512 256&#xA;               C 512 416 416 512 256 512&#xA;               C 96 512 0 416 0 256 Z"></path>
+    </clipPath>
+
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#3B9BFF"></stop>
+      <stop offset="40%" stop-color="#1976d2"></stop>
+      <stop offset="80%" stop-color="#0d47a1"></stop>
+      <stop offset="100%" stop-color="#0a1f5c"></stop>
+    </linearGradient>
+
+    
+    <linearGradient id="topLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"></stop>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"></stop>
+    </linearGradient>
+
+    
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"></stop>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0"></stop>
+      <stop offset="100%" stop-color="#0a1f5c" stop-opacity="0.18"></stop>
+    </linearGradient>
+
+    
+    <linearGradient id="cedar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"></stop>
+      <stop offset="100%" stop-color="#cfe0f5"></stop>
+    </linearGradient>
+
+    
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"></stop>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.12"></stop>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.35"></stop>
+    </linearGradient>
+
+    
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="34"></feGaussianBlur>
+    </filter>
+
+    
+    <filter id="symGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="g"></feGaussianBlur>
+      <feMerge><feMergeNode in="g"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge>
+    </filter>
+
+    
+    <g id="cedarMark">
+      
+      <path d="M 136 196 Q 256 116 376 196" stroke="#ffffff" stroke-opacity="0.55" stroke-width="6" fill="none" stroke-linecap="round"></path>
+      <path d="M 174 212 Q 256 156 338 212" stroke="#ffffff" stroke-opacity="0.38" stroke-width="5" fill="none" stroke-linecap="round"></path>
+      
+      <circle cx="256" cy="172" r="14" fill="#ffffff" fill-opacity="0.22"></circle>
+      <circle cx="256" cy="172" r="7" fill="#ffffff"></circle>
+      
+      <g fill="url(#cedar)">
+        <path d="M 256 196 L 300 250 L 212 250 Z"></path>
+        <path d="M 256 232 L 322 308 L 190 308 Z"></path>
+        <path d="M 256 274 L 348 372 L 164 372 Z"></path>
+        <rect x="244" y="372" width="24" height="36" rx="3"></rect>
+      </g>
+      
+      <circle cx="104" cy="208" r="4" fill="#ffffff" fill-opacity="0.7"></circle>
+      <circle cx="408" cy="208" r="4" fill="#ffffff" fill-opacity="0.7"></circle>
+      <circle cx="84" cy="284" r="3" fill="#ffffff" fill-opacity="0.45"></circle>
+      <circle cx="428" cy="284" r="3" fill="#ffffff" fill-opacity="0.45"></circle>
+      <circle cx="118" cy="360" r="2.5" fill="#ffffff" fill-opacity="0.4"></circle>
+      <circle cx="394" cy="360" r="2.5" fill="#ffffff" fill-opacity="0.4"></circle>
+    </g>
+  </defs>
+
+  
+  <g clip-path="url(#sq)">
+    
+    <rect width="512" height="512" fill="url(#bg)"></rect>
+    
+    <ellipse cx="150" cy="80" rx="260" ry="140" fill="#ffffff" opacity="0.30" filter="url(#blur)"></ellipse>
+    
+    <rect width="512" height="290" fill="url(#topLight)"></rect>
+    
+    <rect width="512" height="512" fill="url(#sheen)"></rect>
+    
+    <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+      <line x1="0" y1="128" x2="512" y2="128"></line>
+      <line x1="0" y1="256" x2="512" y2="256"></line>
+      <line x1="0" y1="384" x2="512" y2="384"></line>
+      <line x1="128" y1="0" x2="128" y2="512"></line>
+      <line x1="256" y1="0" x2="256" y2="512"></line>
+      <line x1="384" y1="0" x2="384" y2="512"></line>
+    </g>
+    
+    <use href="#cedarMark" filter="url(#symGlow)"></use>
+  </g>
+
+  
+  <path d="M 0.5 256&#xA;           C 0.5 96 96 0.5 256 0.5&#xA;           C 416 0.5 511.5 96 511.5 256&#xA;           C 511.5 416 416 511.5 256 511.5&#xA;           C 96 511.5 0.5 416 0.5 256 Z" fill="none" stroke="url(#rim)" stroke-width="1"></path>
+</svg>
