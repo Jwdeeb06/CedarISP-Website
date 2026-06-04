@@ -3,39 +3,39 @@ import { Link } from 'react-router-dom'
 
 const PLANS = [
   {
-    tag: 'Solo', price: '$199', unit: 'one-time / machine',
-    line: 'For a single shop or office. One Windows machine. All modules. Lifetime updates within v1.x.',
-    cta: 'Buy Solo license',
-    has: [true, true, true, true, true, false, false, false],
+    tag: 'Monthly', price: '$15', unit: 'per month',
+    line: 'All 9 modules. Cancel any time. Full access on one machine with a 7-day local license cache.',
+    cta: 'Get Monthly',
+    has: [true, true, false, true, true, false, false, false],
   },
   {
-    tag: 'Shop', price: '$449', unit: 'one-time / up to 3 machines', popular: true,
-    line: 'For multi-counter shops. Up to 3 activations. Priority email support. Same shared license server.',
-    cta: 'Buy Shop license',
-    has: [true, true, true, true, true, true, true, false],
+    tag: 'Yearly', price: '$120', unit: 'per year — save 33%', popular: true,
+    line: 'Same full access at a lower monthly rate. Best for shops running year-round with no interruptions.',
+    cta: 'Get Yearly',
+    has: [true, true, false, true, true, true, true, false],
   },
   {
-    tag: 'Custom', price: 'Talk', unit: 'branding & extensions',
-    line: "Custom branding, extra modules, training, or sub-reseller deals. We'll build a quote.",
+    tag: 'Custom', price: 'Contact us', unit: 'lifetime · branding & extensions',
+    line: "One-time lifetime license with custom branding, extra modules, training, or reseller deals. We'll build a quote.",
     cta: 'Request a quote',
     has: [true, true, true, true, true, true, true, true],
   },
 ]
 
 const PLAN_FEATURES = [
-  'Machine activation', 'All 9 modules', 'Lifetime v1.x updates',
+  'Machine activation', 'All 9 modules', 'Lifetime license',
   '14-day refund', 'Map · POS · WhatsApp', 'Priority support',
   'Re-activation on hardware change', 'Custom branding & training',
 ]
 
 const COMPARE = [
-  ['Windows installations', '1', '3', 'Unlimited'],
+  ['Billing', 'Monthly', 'Yearly', 'One-time'],
   ['All 9 modules', '●', '●', '●'],
   ['Network map (Leaflet)', '●', '●', '●'],
   ['POS terminal & inventory', '●', '●', '●'],
   ['WhatsApp bulk blasts', '●', '●', '●'],
   ['Support response time', 'Best-effort', '~24h', 'Priority'],
-  ['Lifetime v1.x updates', '●', '●', '●'],
+  ['Lifetime license', '—', '—', '●'],
   ['Custom branding', '—', '—', '●'],
   ['Training session', '—', '—', '●'],
   ['Reseller pricing', '—', '—', '●'],
@@ -44,19 +44,19 @@ const COMPARE = [
 const FAQ = [
   {
     q: 'What happens if the license server is down?',
-    a: "Nothing breaks. After your first successful validation, Cedar ISP caches the license locally for 7 days. The app keeps running normally — it'll just try to revalidate quietly in the background on each launch.",
+    a: "Nothing breaks. After your first successful validation, Cedar ISP caches the license locally for 7 days. The app keeps running normally — it'll revalidate quietly in the background on each launch.",
   },
   {
-    q: 'Is there a monthly subscription?',
-    a: 'No. You pay once for the license and keep running it. We do not charge per user, per subscriber, or per month. Lifetime updates within the v1.x series are included.',
+    q: 'Can I cancel a monthly or yearly plan?',
+    a: 'Yes. Cancel any time from your account and you keep access until the end of the billing period. No questions asked.',
   },
   {
     q: 'Can I move my license to a new machine?',
-    a: 'Yes — the Shop plan and above allow seat re-activation on hardware change. Email us your current key and the machine identifier and we will reset it within 24 hours.',
+    a: 'Yes — the Yearly and Custom plans allow re-activation on hardware change. Email us your key and machine identifier and we will reset it within 24 hours.',
   },
   {
     q: 'Does Cedar ISP work without internet?',
-    a: 'Yes — entirely. The only internet requirement is the initial license check on first install, which then caches for 7 days. Everything else (database, maps, invoices, POS) runs locally.',
+    a: 'Yes — entirely. The only internet requirement is the license check on each launch, which caches for 7 days. Everything else (database, maps, invoices, POS) runs locally.',
   },
   {
     q: 'What about my data — where does it live?',
@@ -64,7 +64,7 @@ const FAQ = [
   },
   {
     q: 'Can I try before I buy?',
-    a: "Yes. Download a free evaluation copy and use it on your real data for 14 days. If it doesn't fit, we'll refund — or you keep using it past activation.",
+    a: "Yes. Download a free evaluation copy and use it on your real data for 14 days. If it doesn't fit, we'll refund in full.",
   },
 ]
 
@@ -77,14 +77,14 @@ export default function Pricing() {
         <div className="page-hero-inner">
           <div className="reveal">
             <div className="eyebrow"><span>Pricing · one-time, honest</span></div>
-            <h1>Pay once. <span className="sans accent">Run forever.</span></h1>
+            <h1>Simple pricing. <span className="sans accent">No surprises.</span></h1>
             <p className="deck">
-              No monthly subscription. No per-user tax. One license per machine,
-              validated once and cached so you never get locked out.
+              Monthly or yearly — cancel any time. Or go lifetime with a custom
+              plan built around your shop.
             </p>
           </div>
           <div className="meta">
-            3 PLANS<br /><b>USD · ONE-TIME</b><br />14-DAY REFUND
+            3 PLANS<br /><b>USD · MONTHLY / YEARLY</b><br />14-DAY REFUND
           </div>
         </div>
       </section>

@@ -12,12 +12,12 @@ const CHANNELS = [
 ]
 
 export default function Contact() {
-  const [form, setForm] = useState({ name: '', email: '', org: '', msg: '' })
+  const [form, setForm] = useState({ name: '', org: '', msg: '' })
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value })
 
   const send = () => {
-    const body = `Name: ${form.name}%0AEmail: ${form.email}%0AOrg: ${form.org}%0A%0A${encodeURIComponent(form.msg)}`
-    window.location.href = `mailto:sales@cedar-isp.example?subject=${encodeURIComponent('Cedar ISP enquiry — ' + (form.org || form.name))}&body=${body}`
+    const body = `Name: ${form.name}%0AOrg: ${form.org}%0A%0A${encodeURIComponent(form.msg)}`
+    window.location.href = `mailto:Jawaddeeb08@gmail.com?subject=${encodeURIComponent('Cedar ISP enquiry — ' + (form.org || form.name))}&body=${body}`
   }
 
   return (
@@ -61,10 +61,6 @@ export default function Contact() {
                 <label>
                   <span>Your name</span>
                   <input value={form.name} onChange={set('name')} placeholder="Jawad Deeb" />
-                </label>
-                <label>
-                  <span>Email address</span>
-                  <input value={form.email} onChange={set('email')} placeholder="Jawaddeeb08@gmail.com" type="email" />
                 </label>
                 <label>
                   <span>Shop / organization</span>
